@@ -64,6 +64,7 @@ $(document).ready(
                 $("<input>").attr(
                     {
                         type : "number",
+                        step : "any",
                         id : `input_price_${row_value}`,
                         name :  `price_${row_value}`
                     }
@@ -124,6 +125,16 @@ $(document).ready(
                     return false;
                 }
                 else {
+
+                    $("#input_n_rows").val(Number($('#grocery_table tr').length));
+
+                    for (let i = 0; i < Number($('#grocery_table tr').length); i++) {
+
+                        $("#div_items").append(`<input type="text" name="items[]" value="${$('#grocery_table tr').eq(i).find('[id^="input_item_"]').val()}">`);
+                        $("#div_categories").append(`<input type="text" name="categories[]" value="${$('#grocery_table tr').eq(i).find('[id^="input_category_"]').val()}">`);
+                        $("#div_prices").append(`<input type="number" step="any" name="prices[]" value="${$('#grocery_table tr').eq(i).find('[id^="input_price_"]').val()}">`);
+                    }
+
                     return true;
                 }
             }

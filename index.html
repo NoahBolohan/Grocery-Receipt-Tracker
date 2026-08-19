@@ -16,7 +16,7 @@
 
     <body>
 
-        <form class="google_form" id="google_form" name="google_form"  target="_top" method="POST" action="https://script.google.com/macros/s/AKfycbxtnEyVfj-xL8JZoj_PH-_Y_uROpOe8y4xEwTOj2D7b_Cf8oSZglcsFBP3MtN4dTlxVKQ/exec">
+        <form class="google_form" id="google_form" name="google_form"  target="_top" method="POST" action="https://script.google.com/macros/s/AKfycbxxhWUGBY3LXoHXSEse6dve7uWbESRHhF-UrN_va8Cvq0csSQOMJIuNIDGeTtx8WwcXCw/exec">
 
             <div class="container-fluid" id="container_header">
 
@@ -50,7 +50,7 @@
 
                     <div class="col-auto">
 
-                        <input type="text" id="store" name="store"/>
+                        <input type="text" id="store" name="store" required/>
                     </div>
                 </div>
 
@@ -85,11 +85,21 @@
                     </div>
                 </div>
 
+                <div style="visibility:hidden;max-height:0;" id="div_n_rows">
+                    <input id="input_n_rows" name="n_rows">
+                </div>
+
+                <div style="visibility:hidden;max-height:0;" id="div_items"></div>
+
+                <div style="visibility:hidden;max-height:0;" id="div_categories"></div>
+
+                <div style="visibility:hidden;max-height:0;" id="div_prices"> </div>
+
                 <div class="row justify-content-center align-items-center pt-5">
 
                     <div class="col-auto align-self-center">
 
-                        <button class="w-100 btn btn-success" id="submit" name="submit" access="false" type="submit">
+                        <button class="w-100 btn btn-success" id="submit" name="submit" value="Groceries" access="false" type="submit">
                             Submit
                         </button>
                     </div>
